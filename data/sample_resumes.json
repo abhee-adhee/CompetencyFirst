@@ -1,0 +1,7 @@
+[
+  {"filename": "resume_001.txt", "text": "Rahul Kumar\nMale | Chennai\nrahul@example.com | 9876543210\n\nPython Data Analyst with 4 years of experience. Skills: Python, SQL, Pandas, Machine Learning, Power BI, Git.\n\nProjects:\nMachine Learning sales prediction system using Python, Pandas and Scikit-learn.\n\nEducation:\nBachelor of Engineering in Computer Science.\n\nCertifications:\nGoogle Data Analytics"},
+  {"filename": "resume_002.txt", "text": "Priya Shah\nFemale | Mumbai\n\nData analyst with 3 years of experience. Skills: Python, SQL, Pandas, Machine Learning, Tableau.\nProjects:\nCustomer churn prediction with Python and machine learning.\nEducation:\nB.Tech Computer Science."},
+  {"filename": "resume_003.txt", "text": "Jordan Lee\nToronto\n\nSoftware professional with 2 years of experience. Skills: Python, SQL, Pandas.\nProjects:\nSQL reporting dashboard and data analysis project.\nEducation:\nBachelor's degree."},
+  {"filename": "resume_004.txt", "text": "Sam Wilson\n\nJunior developer with 1 year of experience. Skills: JavaScript, HTML, CSS.\nProjects:\nFrontend website.\nEducation:\nDiploma in Technology."},
+  {"filename": "resume_005.txt", "text": "Aisha Patel\nFemale | Pune\n\nBusiness analyst with 5 years of experience. Skills: Python, SQL, Pandas, Machine Learning, Power BI, Excel.\nProjects:\nMachine learning forecasting and Power BI analytics.\nEducation:\nMaster's degree."}
+]

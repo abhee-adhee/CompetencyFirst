@@ -1,0 +1,20 @@
+Python Data Analyst
+
+Required Skills:
+Python
+SQL
+Pandas
+Machine Learning
+
+Preferred Skills:
+Power BI
+Docker
+
+Experience:
+2+ years
+
+Education:
+Bachelor's degree
+
+Certifications:
+Google Data Analytics
