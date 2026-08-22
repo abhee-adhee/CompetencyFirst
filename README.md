@@ -5,7 +5,7 @@ CompetencyFirst is a local, deterministic recruitment screening MVP for qualific
 Resume screening can expose recruiters and ranking systems to names, gender indicators, locations, age, and other information unrelated to job performance. Hidden or opaque scoring also makes review difficult.
 
 ## Solution
-FairHire accepts a structured job description and multiple PDF resumes, extracts text locally, masks common personal identifiers, extracts job-relevant evidence, calculates an explainable score, ranks candidates by anonymous code, runs counterfactual sensitivity checks, and records recruiter decisions in SQLite.
+CompetencyFirst accepts a structured job description and multiple PDF resumes, extracts text locally, masks common personal identifiers, extracts job-relevant evidence, calculates an explainable score, ranks candidates by anonymous code, runs counterfactual sensitivity checks, and records recruiter decisions in SQLite.
 
 ## Features
 
