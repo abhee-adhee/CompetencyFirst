@@ -1,6 +1,5 @@
-# FairHire AI
-
-FairHire AI is a local, deterministic recruitment screening MVP for qualification-first review. It reduces exposure to irrelevant demographic information and provides a transparent mechanism for detecting potential demographic influence through counterfactual testing. It does not claim to eliminate bias and it never makes a final hiring decision.
+# CompetencyFirst
+CompetencyFirst is a local, deterministic recruitment screening MVP for qualification-first review. It reduces exposure to irrelevant demographic information and provides a transparent mechanism for detecting potential demographic influence through counterfactual testing. It does not claim to eliminate bias and it never makes a final hiring decision.
 
 ## Problem
 Resume screening can expose recruiters and ranking systems to names, gender indicators, locations, age, and other information unrelated to job performance. Hidden or opaque scoring also makes review difficult.
